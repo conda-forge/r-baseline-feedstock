@@ -3,7 +3,7 @@
 
 package:
   name: r-baseline
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cab4794e20656054a01bb30c8c67df5baffb81bd172a69a435d2cb36f748bcec
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
